@@ -1,0 +1,6 @@
+{
+  "name": "Mushaf & Tafsir Digital",
+  "description": "Aplikasi Al-Qur'an dan Studi Tafsir Digital dengan Tafsir Kemenag, audio murottal per ayat, dan catatan analisis akademik untuk mahasiswa Ilmu Al-Qur'an dan Tafsir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
